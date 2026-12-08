@@ -18,7 +18,7 @@ Ta strona internetowa została wygenerowana w środowisku **RStudio** przy użyc
 
 ## Moja uczelnia
 
-![Budynek uczelni](assets/uczelnia.jpg){width=70%}
+(assets/uczelnia.jpg){width=70%}
 
 ---
 
