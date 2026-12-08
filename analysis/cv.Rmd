@@ -1,0 +1,15 @@
+---
+title: "cv"
+author: "Owi3ca"
+date: "2026-12-08"
+output: workflowr::wflow_html
+editor_options:
+  chunk_output_type: console
+---
+
+## Introduction
+
+```{r}
+
+```
+
