@@ -18,7 +18,7 @@ Ta strona internetowa została wygenerowana w środowisku **RStudio** przy użyc
 
 ## Moja uczelnia
 
-(assets/uczelnia.jpg){width=70%}
+![Budynek Uniwersytetu Przyrodniczego w Poznaniu](https://www.up.poznan.pl/sites/default/files/styles/upp_desktop_1920/public/2025-10/baner_ranking_1920x1080_0.jpg?itok=7tv_RIFL){width=70%}
 
 ---
 
