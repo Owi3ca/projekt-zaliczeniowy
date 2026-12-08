@@ -1,5 +1,5 @@
 ---
-title: "Home"
+title: "Strona główna"
 site: workflowr::wflow_site
 output:
   workflowr::wflow_html:
@@ -8,4 +8,22 @@ editor_options:
   chunk_output_type: console
 ---
 
-Welcome to my research website.
+## O mnie
+
+Nazywam się **Mateusz Owczarek** i jestem studentem kierunku **Informatyka I Inżynieria Danych** na **Uniwersytecie Przyrodniczym w Poznaniu**.
+
+Ta strona internetowa została wygenerowana w środowisku **RStudio** przy użyciu pakietu **workflowr**.
+
+---
+
+## Moja uczelnia
+
+![Budynek uczelni](assets/uczelnia.jpg){width=70%}
+
+---
+
+## Co znajdziesz na stronie?
+
+* **CV** – moje wykształcenie, umiejętności i zainteresowania
+* **Analiza danych** – przetwarzanie danych w `dplyr` oraz wizualizacje w `ggplot2`.
+* **Prezentacja** – prezentacja wykonana w Quarto na temat moich pasji i zainteresowań.

@@ -1,15 +1,42 @@
 ---
-title: "cv"
-author: "Owi3ca"
-date: "2026-12-08"
-output: workflowr::wflow_html
+title: "Curriculum Vitae"
+output:
+  workflowr::wflow_html:
+    toc: true
+    toc_float: true
 editor_options:
   chunk_output_type: console
 ---
 
-## Introduction
+## Dane podstawowe
 
-```{r}
+* **Imię i nazwisko:** Mateusz Owczarek
+* **Miasto:** Śrem
+* **E-mail:** 101560@student.up.poznan.pl
+* **Numer telefonu:** 573-298-505
 
-```
+---
+
+## Wykształcenie
+
+* **2024 – obecnie** | **Uniwersytet Przyrodniczy w Poznaniu**  
+  *Kierunek: Informatyka I Inżynieria Danych* – studia I stopnia
+* **2020 – 2024** | **Liceum Ogólnokształcące im. Gen. Józefa Wybickiego w Śremie**  
+  *Profil: matematyczno-fizyczno-informatyczny*
+
+---
+
+## Umiejętności
+
+* **Programowanie i analiza danych:** RStudio, C++, C#, Python
+* **Narzędzia:**pakiet MS Office.
+* **Języki obce:** Język angielski (poziom B2), język polski (ojczysty).
+
+---
+
+## Projekty studenckie i doświadczenie
+
+* **Strona internetowa i analiza danych w R (2026)**  
+  Stworzenie reprodukowalnej strony w pakiecie `workflowr`, obejmującej przetwarzanie danych w `dplyr`, wykresy w `ggplot2` oraz prezentację w Quarto.
+
 
